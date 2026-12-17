@@ -1,0 +1,3164 @@
+{
+  "schema": 2,
+  "id": "a668a4b770ae",
+  "name": "Muş — 2026–2062 hesap zinciri SİSTEM SINAMASI",
+  "location": "Muş",
+  "start": 2026,
+  "end": 2062,
+  "method": "Manuel yıllık seri",
+  "waste_growth": 0.68,
+  "growth_source": "Muş 2014–2024 kullanıcı kabulü; örnek projeksiyonun ara yuvarlanmış q serisi ayrıca kayıtlı",
+  "areas": [
+    {
+      "id": "mus0",
+      "name": "Bulanık",
+      "code": "",
+      "coverage": 100,
+      "method": "Manuel yıllık seri"
+    },
+    {
+      "id": "mus1",
+      "name": "Hasköy",
+      "code": "",
+      "coverage": 100,
+      "method": "Manuel yıllık seri"
+    },
+    {
+      "id": "mus2",
+      "name": "Korkut",
+      "code": "",
+      "coverage": 100,
+      "method": "Manuel yıllık seri"
+    },
+    {
+      "id": "mus3",
+      "name": "Malazgirt",
+      "code": "",
+      "coverage": 100,
+      "method": "Manuel yıllık seri"
+    },
+    {
+      "id": "mus4",
+      "name": "Merkez",
+      "code": "",
+      "coverage": 100,
+      "method": "Manuel yıllık seri"
+    },
+    {
+      "id": "mus5",
+      "name": "Varto",
+      "code": "",
+      "coverage": 100,
+      "method": "Manuel yıllık seri"
+    }
+  ],
+  "population": [
+    {
+      "id": "28b60464633d",
+      "area": "mus0",
+      "year": 2025,
+      "value": 42940,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2025 projeksiyonu"
+    },
+    {
+      "id": "34be47007b04",
+      "area": "mus1",
+      "year": 2025,
+      "value": 21091,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2025 projeksiyonu"
+    },
+    {
+      "id": "fc39122ef9b9",
+      "area": "mus2",
+      "year": 2025,
+      "value": 5882,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2025 projeksiyonu"
+    },
+    {
+      "id": "70aaafe0f78e",
+      "area": "mus3",
+      "year": 2025,
+      "value": 19475,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2025 projeksiyonu"
+    },
+    {
+      "id": "64e7564ce48f",
+      "area": "mus4",
+      "year": 2025,
+      "value": 153297,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2025 projeksiyonu"
+    },
+    {
+      "id": "435896251a6d",
+      "area": "mus5",
+      "year": 2025,
+      "value": 11174,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2025 projeksiyonu"
+    },
+    {
+      "id": "7279688024c5",
+      "area": "mus0",
+      "year": 2026,
+      "value": 43369,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2026 projeksiyonu"
+    },
+    {
+      "id": "e365f2ab4e5d",
+      "area": "mus1",
+      "year": 2026,
+      "value": 21724,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2026 projeksiyonu"
+    },
+    {
+      "id": "f502fa334e3d",
+      "area": "mus2",
+      "year": 2026,
+      "value": 5941,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2026 projeksiyonu"
+    },
+    {
+      "id": "173dcd1b7b83",
+      "area": "mus3",
+      "year": 2026,
+      "value": 19670,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2026 projeksiyonu"
+    },
+    {
+      "id": "e508dd992cec",
+      "area": "mus4",
+      "year": 2026,
+      "value": 157727,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2026 projeksiyonu"
+    },
+    {
+      "id": "d1f69299c646",
+      "area": "mus5",
+      "year": 2026,
+      "value": 11304,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2026 projeksiyonu"
+    },
+    {
+      "id": "4afe585920b6",
+      "area": "mus0",
+      "year": 2027,
+      "value": 43803,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2027 projeksiyonu"
+    },
+    {
+      "id": "78b5052cd1c6",
+      "area": "mus1",
+      "year": 2027,
+      "value": 22375,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2027 projeksiyonu"
+    },
+    {
+      "id": "5f0b34f33245",
+      "area": "mus2",
+      "year": 2027,
+      "value": 6000,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2027 projeksiyonu"
+    },
+    {
+      "id": "b859b1f24ab6",
+      "area": "mus3",
+      "year": 2027,
+      "value": 19866,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2027 projeksiyonu"
+    },
+    {
+      "id": "ed371e2b885b",
+      "area": "mus4",
+      "year": 2027,
+      "value": 162286,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2027 projeksiyonu"
+    },
+    {
+      "id": "ac7107c04cf3",
+      "area": "mus5",
+      "year": 2027,
+      "value": 11435,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2027 projeksiyonu"
+    },
+    {
+      "id": "879f330c1f24",
+      "area": "mus0",
+      "year": 2028,
+      "value": 44241,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2028 projeksiyonu"
+    },
+    {
+      "id": "dea6763f587c",
+      "area": "mus1",
+      "year": 2028,
+      "value": 23047,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2028 projeksiyonu"
+    },
+    {
+      "id": "beae9e7fef51",
+      "area": "mus2",
+      "year": 2028,
+      "value": 6060,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2028 projeksiyonu"
+    },
+    {
+      "id": "98c4a71b99be",
+      "area": "mus3",
+      "year": 2028,
+      "value": 20065,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2028 projeksiyonu"
+    },
+    {
+      "id": "0f9a6ecaff6e",
+      "area": "mus4",
+      "year": 2028,
+      "value": 166976,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2028 projeksiyonu"
+    },
+    {
+      "id": "dc18f5ea81f4",
+      "area": "mus5",
+      "year": 2028,
+      "value": 11567,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2028 projeksiyonu"
+    },
+    {
+      "id": "ee4b2814d9a4",
+      "area": "mus0",
+      "year": 2029,
+      "value": 44684,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2029 projeksiyonu"
+    },
+    {
+      "id": "695d9c48be4a",
+      "area": "mus1",
+      "year": 2029,
+      "value": 23738,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2029 projeksiyonu"
+    },
+    {
+      "id": "36f4c26ff06f",
+      "area": "mus2",
+      "year": 2029,
+      "value": 6121,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2029 projeksiyonu"
+    },
+    {
+      "id": "fbedba222ebf",
+      "area": "mus3",
+      "year": 2029,
+      "value": 20266,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2029 projeksiyonu"
+    },
+    {
+      "id": "18116a8cf09a",
+      "area": "mus4",
+      "year": 2029,
+      "value": 171801,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2029 projeksiyonu"
+    },
+    {
+      "id": "7427ff84440b",
+      "area": "mus5",
+      "year": 2029,
+      "value": 11702,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2029 projeksiyonu"
+    },
+    {
+      "id": "4979a6c3305c",
+      "area": "mus0",
+      "year": 2030,
+      "value": 45130,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2030 projeksiyonu"
+    },
+    {
+      "id": "7c28dc5b1ec2",
+      "area": "mus1",
+      "year": 2030,
+      "value": 24450,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2030 projeksiyonu"
+    },
+    {
+      "id": "f0a4fa4c49c2",
+      "area": "mus2",
+      "year": 2030,
+      "value": 6182,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2030 projeksiyonu"
+    },
+    {
+      "id": "6c20a3f5f8dd",
+      "area": "mus3",
+      "year": 2030,
+      "value": 20468,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2030 projeksiyonu"
+    },
+    {
+      "id": "819832685a11",
+      "area": "mus4",
+      "year": 2030,
+      "value": 176766,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2030 projeksiyonu"
+    },
+    {
+      "id": "f3be53bc28fa",
+      "area": "mus5",
+      "year": 2030,
+      "value": 11837,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2030 projeksiyonu"
+    },
+    {
+      "id": "4b1bcd2d50e3",
+      "area": "mus0",
+      "year": 2031,
+      "value": 45582,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2031 projeksiyonu"
+    },
+    {
+      "id": "c0ba76be43fd",
+      "area": "mus1",
+      "year": 2031,
+      "value": 25184,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2031 projeksiyonu"
+    },
+    {
+      "id": "40a9dca357c6",
+      "area": "mus2",
+      "year": 2031,
+      "value": 6244,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2031 projeksiyonu"
+    },
+    {
+      "id": "a2c0ec8b748e",
+      "area": "mus3",
+      "year": 2031,
+      "value": 20673,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2031 projeksiyonu"
+    },
+    {
+      "id": "450089d24850",
+      "area": "mus4",
+      "year": 2031,
+      "value": 181875,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2031 projeksiyonu"
+    },
+    {
+      "id": "394d18bea6f9",
+      "area": "mus5",
+      "year": 2031,
+      "value": 11975,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2031 projeksiyonu"
+    },
+    {
+      "id": "62117cd548cc",
+      "area": "mus0",
+      "year": 2032,
+      "value": 46037,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2032 projeksiyonu"
+    },
+    {
+      "id": "da723cc4f543",
+      "area": "mus1",
+      "year": 2032,
+      "value": 25939,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2032 projeksiyonu"
+    },
+    {
+      "id": "2f5e67af605a",
+      "area": "mus2",
+      "year": 2032,
+      "value": 6306,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2032 projeksiyonu"
+    },
+    {
+      "id": "e79d4084d71f",
+      "area": "mus3",
+      "year": 2032,
+      "value": 20880,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2032 projeksiyonu"
+    },
+    {
+      "id": "d5c83034c811",
+      "area": "mus4",
+      "year": 2032,
+      "value": 187131,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2032 projeksiyonu"
+    },
+    {
+      "id": "e7701c313156",
+      "area": "mus5",
+      "year": 2032,
+      "value": 12114,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2032 projeksiyonu"
+    },
+    {
+      "id": "c6a57b2a77ff",
+      "area": "mus0",
+      "year": 2033,
+      "value": 46498,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2033 projeksiyonu"
+    },
+    {
+      "id": "5c7b219fe9b9",
+      "area": "mus1",
+      "year": 2033,
+      "value": 26717,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2033 projeksiyonu"
+    },
+    {
+      "id": "f89cff9981ad",
+      "area": "mus2",
+      "year": 2033,
+      "value": 6369,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2033 projeksiyonu"
+    },
+    {
+      "id": "f2dc6be6e82b",
+      "area": "mus3",
+      "year": 2033,
+      "value": 21089,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2033 projeksiyonu"
+    },
+    {
+      "id": "beb4cc32712c",
+      "area": "mus4",
+      "year": 2033,
+      "value": 192539,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2033 projeksiyonu"
+    },
+    {
+      "id": "a8615ea5bda3",
+      "area": "mus5",
+      "year": 2033,
+      "value": 12254,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2033 projeksiyonu"
+    },
+    {
+      "id": "44a597a9b08d",
+      "area": "mus0",
+      "year": 2034,
+      "value": 46963,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2034 projeksiyonu"
+    },
+    {
+      "id": "f240b5bb27d5",
+      "area": "mus1",
+      "year": 2034,
+      "value": 27519,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2034 projeksiyonu"
+    },
+    {
+      "id": "add8163a4780",
+      "area": "mus2",
+      "year": 2034,
+      "value": 6433,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2034 projeksiyonu"
+    },
+    {
+      "id": "7f9f7e546716",
+      "area": "mus3",
+      "year": 2034,
+      "value": 21300,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2034 projeksiyonu"
+    },
+    {
+      "id": "677131a63b1f",
+      "area": "mus4",
+      "year": 2034,
+      "value": 198104,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2034 projeksiyonu"
+    },
+    {
+      "id": "57f2bd39538f",
+      "area": "mus5",
+      "year": 2034,
+      "value": 12396,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2034 projeksiyonu"
+    },
+    {
+      "id": "1d5a07357d6c",
+      "area": "mus0",
+      "year": 2035,
+      "value": 47432,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2035 projeksiyonu"
+    },
+    {
+      "id": "cb748a96db73",
+      "area": "mus1",
+      "year": 2035,
+      "value": 28345,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2035 projeksiyonu"
+    },
+    {
+      "id": "07b82473116a",
+      "area": "mus2",
+      "year": 2035,
+      "value": 6497,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2035 projeksiyonu"
+    },
+    {
+      "id": "dbf005ec0b82",
+      "area": "mus3",
+      "year": 2035,
+      "value": 21513,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2035 projeksiyonu"
+    },
+    {
+      "id": "633ccc50fb23",
+      "area": "mus4",
+      "year": 2035,
+      "value": 203829,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2035 projeksiyonu"
+    },
+    {
+      "id": "d86dc71f20d0",
+      "area": "mus5",
+      "year": 2035,
+      "value": 12540,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2035 projeksiyonu"
+    },
+    {
+      "id": "9b0becf13874",
+      "area": "mus0",
+      "year": 2036,
+      "value": 47907,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2036 projeksiyonu"
+    },
+    {
+      "id": "d8bac7c3857c",
+      "area": "mus1",
+      "year": 2036,
+      "value": 29195,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2036 projeksiyonu"
+    },
+    {
+      "id": "551ffd88a3b4",
+      "area": "mus2",
+      "year": 2036,
+      "value": 6562,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2036 projeksiyonu"
+    },
+    {
+      "id": "d65492bbec25",
+      "area": "mus3",
+      "year": 2036,
+      "value": 21728,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2036 projeksiyonu"
+    },
+    {
+      "id": "dd97c25cdb47",
+      "area": "mus4",
+      "year": 2036,
+      "value": 209719,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2036 projeksiyonu"
+    },
+    {
+      "id": "f09ccb6ca94d",
+      "area": "mus5",
+      "year": 2036,
+      "value": 12685,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2036 projeksiyonu"
+    },
+    {
+      "id": "a12796588e48",
+      "area": "mus0",
+      "year": 2037,
+      "value": 48386,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2037 projeksiyonu"
+    },
+    {
+      "id": "6e59def16265",
+      "area": "mus1",
+      "year": 2037,
+      "value": 30071,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2037 projeksiyonu"
+    },
+    {
+      "id": "ccb6edafcd80",
+      "area": "mus2",
+      "year": 2037,
+      "value": 6628,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2037 projeksiyonu"
+    },
+    {
+      "id": "67afcad70c44",
+      "area": "mus3",
+      "year": 2037,
+      "value": 21945,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2037 projeksiyonu"
+    },
+    {
+      "id": "66723741002f",
+      "area": "mus4",
+      "year": 2037,
+      "value": 215780,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2037 projeksiyonu"
+    },
+    {
+      "id": "7b05a8946184",
+      "area": "mus5",
+      "year": 2037,
+      "value": 12833,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2037 projeksiyonu"
+    },
+    {
+      "id": "4a1c3125227c",
+      "area": "mus0",
+      "year": 2038,
+      "value": 48870,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2038 projeksiyonu"
+    },
+    {
+      "id": "55e3645c7464",
+      "area": "mus1",
+      "year": 2038,
+      "value": 30973,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2038 projeksiyonu"
+    },
+    {
+      "id": "aac0091db73e",
+      "area": "mus2",
+      "year": 2038,
+      "value": 6694,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2038 projeksiyonu"
+    },
+    {
+      "id": "6530c3b4a968",
+      "area": "mus3",
+      "year": 2038,
+      "value": 22164,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2038 projeksiyonu"
+    },
+    {
+      "id": "cc413d9a5da0",
+      "area": "mus4",
+      "year": 2038,
+      "value": 222016,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2038 projeksiyonu"
+    },
+    {
+      "id": "84a9291ae20b",
+      "area": "mus5",
+      "year": 2038,
+      "value": 12981,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2038 projeksiyonu"
+    },
+    {
+      "id": "b3d019bfe925",
+      "area": "mus0",
+      "year": 2039,
+      "value": 49358,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2039 projeksiyonu"
+    },
+    {
+      "id": "f1f56a1061b2",
+      "area": "mus1",
+      "year": 2039,
+      "value": 31902,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2039 projeksiyonu"
+    },
+    {
+      "id": "93cd6540c8a0",
+      "area": "mus2",
+      "year": 2039,
+      "value": 6761,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2039 projeksiyonu"
+    },
+    {
+      "id": "961847586dfb",
+      "area": "mus3",
+      "year": 2039,
+      "value": 22386,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2039 projeksiyonu"
+    },
+    {
+      "id": "9f85412b55d7",
+      "area": "mus4",
+      "year": 2039,
+      "value": 228433,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2039 projeksiyonu"
+    },
+    {
+      "id": "e3dc326b0bc7",
+      "area": "mus5",
+      "year": 2039,
+      "value": 13132,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2039 projeksiyonu"
+    },
+    {
+      "id": "ad23842ca166",
+      "area": "mus0",
+      "year": 2040,
+      "value": 49852,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2040 projeksiyonu"
+    },
+    {
+      "id": "aa682c4ea7b7",
+      "area": "mus1",
+      "year": 2040,
+      "value": 32859,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2040 projeksiyonu"
+    },
+    {
+      "id": "bb28db311131",
+      "area": "mus2",
+      "year": 2040,
+      "value": 6829,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2040 projeksiyonu"
+    },
+    {
+      "id": "14d93a986c8a",
+      "area": "mus3",
+      "year": 2040,
+      "value": 22610,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2040 projeksiyonu"
+    },
+    {
+      "id": "5ec49db6fa23",
+      "area": "mus4",
+      "year": 2040,
+      "value": 235034,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2040 projeksiyonu"
+    },
+    {
+      "id": "6242207a001f",
+      "area": "mus5",
+      "year": 2040,
+      "value": 13284,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2040 projeksiyonu"
+    },
+    {
+      "id": "e62a6f75305b",
+      "area": "mus0",
+      "year": 2041,
+      "value": 50351,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2041 projeksiyonu"
+    },
+    {
+      "id": "19af3dc8c6a1",
+      "area": "mus1",
+      "year": 2041,
+      "value": 33845,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2041 projeksiyonu"
+    },
+    {
+      "id": "f3d4d3449910",
+      "area": "mus2",
+      "year": 2041,
+      "value": 6897,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2041 projeksiyonu"
+    },
+    {
+      "id": "cfa7fba1fbda",
+      "area": "mus3",
+      "year": 2041,
+      "value": 22836,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2041 projeksiyonu"
+    },
+    {
+      "id": "6ee60803d3e0",
+      "area": "mus4",
+      "year": 2041,
+      "value": 241827,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2041 projeksiyonu"
+    },
+    {
+      "id": "18a7f8b00712",
+      "area": "mus5",
+      "year": 2041,
+      "value": 13438,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2041 projeksiyonu"
+    },
+    {
+      "id": "ebdf1dc410cc",
+      "area": "mus0",
+      "year": 2042,
+      "value": 50854,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2042 projeksiyonu"
+    },
+    {
+      "id": "aa017d2faffb",
+      "area": "mus1",
+      "year": 2042,
+      "value": 34860,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2042 projeksiyonu"
+    },
+    {
+      "id": "6b2a11b4746b",
+      "area": "mus2",
+      "year": 2042,
+      "value": 6966,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2042 projeksiyonu"
+    },
+    {
+      "id": "be308d8a8be7",
+      "area": "mus3",
+      "year": 2042,
+      "value": 23064,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2042 projeksiyonu"
+    },
+    {
+      "id": "26dd7c1f02bb",
+      "area": "mus4",
+      "year": 2042,
+      "value": 248816,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2042 projeksiyonu"
+    },
+    {
+      "id": "56446d7b220d",
+      "area": "mus5",
+      "year": 2042,
+      "value": 13594,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2042 projeksiyonu"
+    },
+    {
+      "id": "e62eae772530",
+      "area": "mus0",
+      "year": 2043,
+      "value": 51363,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2043 projeksiyonu"
+    },
+    {
+      "id": "ea3adff46d04",
+      "area": "mus1",
+      "year": 2043,
+      "value": 35906,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2043 projeksiyonu"
+    },
+    {
+      "id": "db1e1ec468a6",
+      "area": "mus2",
+      "year": 2043,
+      "value": 7036,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2043 projeksiyonu"
+    },
+    {
+      "id": "fe0dfe070a68",
+      "area": "mus3",
+      "year": 2043,
+      "value": 23295,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2043 projeksiyonu"
+    },
+    {
+      "id": "6fd4faad2207",
+      "area": "mus4",
+      "year": 2043,
+      "value": 256006,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2043 projeksiyonu"
+    },
+    {
+      "id": "9e35b60a78a0",
+      "area": "mus5",
+      "year": 2043,
+      "value": 13752,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2043 projeksiyonu"
+    },
+    {
+      "id": "cf55b87dc468",
+      "area": "mus0",
+      "year": 2044,
+      "value": 51876,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2044 projeksiyonu"
+    },
+    {
+      "id": "f97c3590bc97",
+      "area": "mus1",
+      "year": 2044,
+      "value": 36983,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2044 projeksiyonu"
+    },
+    {
+      "id": "9fa0bcc28675",
+      "area": "mus2",
+      "year": 2044,
+      "value": 7106,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2044 projeksiyonu"
+    },
+    {
+      "id": "2621d594a480",
+      "area": "mus3",
+      "year": 2044,
+      "value": 23528,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2044 projeksiyonu"
+    },
+    {
+      "id": "c28c0b5cffe2",
+      "area": "mus4",
+      "year": 2044,
+      "value": 263405,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2044 projeksiyonu"
+    },
+    {
+      "id": "41061d57e28e",
+      "area": "mus5",
+      "year": 2044,
+      "value": 13912,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2044 projeksiyonu"
+    },
+    {
+      "id": "51b4b177bce2",
+      "area": "mus0",
+      "year": 2045,
+      "value": 52395,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2045 projeksiyonu"
+    },
+    {
+      "id": "ca21d7e99cfc",
+      "area": "mus1",
+      "year": 2045,
+      "value": 38093,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2045 projeksiyonu"
+    },
+    {
+      "id": "0c391552c9c9",
+      "area": "mus2",
+      "year": 2045,
+      "value": 7177,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2045 projeksiyonu"
+    },
+    {
+      "id": "d69b261613d5",
+      "area": "mus3",
+      "year": 2045,
+      "value": 23763,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2045 projeksiyonu"
+    },
+    {
+      "id": "2c128f7cb805",
+      "area": "mus4",
+      "year": 2045,
+      "value": 271017,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2045 projeksiyonu"
+    },
+    {
+      "id": "aa14e8b87c8e",
+      "area": "mus5",
+      "year": 2045,
+      "value": 14073,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2045 projeksiyonu"
+    },
+    {
+      "id": "5a77b7d90f4b",
+      "area": "mus0",
+      "year": 2046,
+      "value": 52919,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2046 projeksiyonu"
+    },
+    {
+      "id": "758594410a12",
+      "area": "mus1",
+      "year": 2046,
+      "value": 39235,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2046 projeksiyonu"
+    },
+    {
+      "id": "41c67365af7c",
+      "area": "mus2",
+      "year": 2046,
+      "value": 7249,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2046 projeksiyonu"
+    },
+    {
+      "id": "3e2219b09ca8",
+      "area": "mus3",
+      "year": 2046,
+      "value": 24001,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2046 projeksiyonu"
+    },
+    {
+      "id": "3375e614d3ca",
+      "area": "mus4",
+      "year": 2046,
+      "value": 278850,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2046 projeksiyonu"
+    },
+    {
+      "id": "76226b0d194d",
+      "area": "mus5",
+      "year": 2046,
+      "value": 14236,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2046 projeksiyonu"
+    },
+    {
+      "id": "015b903668b3",
+      "area": "mus0",
+      "year": 2047,
+      "value": 53448,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2047 projeksiyonu"
+    },
+    {
+      "id": "4a6cdfe2ff05",
+      "area": "mus1",
+      "year": 2047,
+      "value": 40413,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2047 projeksiyonu"
+    },
+    {
+      "id": "442370d01772",
+      "area": "mus2",
+      "year": 2047,
+      "value": 7321,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2047 projeksiyonu"
+    },
+    {
+      "id": "a00624976cc4",
+      "area": "mus3",
+      "year": 2047,
+      "value": 24241,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2047 projeksiyonu"
+    },
+    {
+      "id": "7d6def02ae12",
+      "area": "mus4",
+      "year": 2047,
+      "value": 286908,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2047 projeksiyonu"
+    },
+    {
+      "id": "08f9bd2d25db",
+      "area": "mus5",
+      "year": 2047,
+      "value": 14401,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2047 projeksiyonu"
+    },
+    {
+      "id": "5e84f1b6f2ab",
+      "area": "mus0",
+      "year": 2048,
+      "value": 53983,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2048 projeksiyonu"
+    },
+    {
+      "id": "c50a4b615032",
+      "area": "mus1",
+      "year": 2048,
+      "value": 41625,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2048 projeksiyonu"
+    },
+    {
+      "id": "49d4ce26b616",
+      "area": "mus2",
+      "year": 2048,
+      "value": 7395,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2048 projeksiyonu"
+    },
+    {
+      "id": "0bc1a65dfb6e",
+      "area": "mus3",
+      "year": 2048,
+      "value": 24483,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2048 projeksiyonu"
+    },
+    {
+      "id": "ccd567c196ec",
+      "area": "mus4",
+      "year": 2048,
+      "value": 295200,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2048 projeksiyonu"
+    },
+    {
+      "id": "3e32e845ce8f",
+      "area": "mus5",
+      "year": 2048,
+      "value": 14568,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2048 projeksiyonu"
+    },
+    {
+      "id": "7f3c5defcb98",
+      "area": "mus0",
+      "year": 2049,
+      "value": 54522,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2049 projeksiyonu"
+    },
+    {
+      "id": "842ddecd80f9",
+      "area": "mus1",
+      "year": 2049,
+      "value": 42874,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2049 projeksiyonu"
+    },
+    {
+      "id": "ce37485e3cca",
+      "area": "mus2",
+      "year": 2049,
+      "value": 7469,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2049 projeksiyonu"
+    },
+    {
+      "id": "f332af58b207",
+      "area": "mus3",
+      "year": 2049,
+      "value": 24728,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2049 projeksiyonu"
+    },
+    {
+      "id": "b576e551e49f",
+      "area": "mus4",
+      "year": 2049,
+      "value": 303731,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2049 projeksiyonu"
+    },
+    {
+      "id": "0efe2520e850",
+      "area": "mus5",
+      "year": 2049,
+      "value": 14737,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2049 projeksiyonu"
+    },
+    {
+      "id": "8d0ffffb48a1",
+      "area": "mus0",
+      "year": 2050,
+      "value": 55068,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2050 projeksiyonu"
+    },
+    {
+      "id": "f455be722ab3",
+      "area": "mus1",
+      "year": 2050,
+      "value": 44160,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2050 projeksiyonu"
+    },
+    {
+      "id": "38793c4cc4e2",
+      "area": "mus2",
+      "year": 2050,
+      "value": 7543,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2050 projeksiyonu"
+    },
+    {
+      "id": "30c5588dc990",
+      "area": "mus3",
+      "year": 2050,
+      "value": 24975,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2050 projeksiyonu"
+    },
+    {
+      "id": "eaef65b70e65",
+      "area": "mus4",
+      "year": 2050,
+      "value": 312509,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2050 projeksiyonu"
+    },
+    {
+      "id": "6bdc452941db",
+      "area": "mus5",
+      "year": 2050,
+      "value": 14908,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2050 projeksiyonu"
+    },
+    {
+      "id": "16df317a81b5",
+      "area": "mus0",
+      "year": 2051,
+      "value": 55618,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2051 projeksiyonu"
+    },
+    {
+      "id": "90567c3345b3",
+      "area": "mus1",
+      "year": 2051,
+      "value": 45485,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2051 projeksiyonu"
+    },
+    {
+      "id": "bd567d1feb1c",
+      "area": "mus2",
+      "year": 2051,
+      "value": 7619,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2051 projeksiyonu"
+    },
+    {
+      "id": "e436da10c8b7",
+      "area": "mus3",
+      "year": 2051,
+      "value": 25225,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2051 projeksiyonu"
+    },
+    {
+      "id": "4461e187c3e4",
+      "area": "mus4",
+      "year": 2051,
+      "value": 321541,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2051 projeksiyonu"
+    },
+    {
+      "id": "8fcfe82f3007",
+      "area": "mus5",
+      "year": 2051,
+      "value": 15081,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2051 projeksiyonu"
+    },
+    {
+      "id": "6ab6e59910b3",
+      "area": "mus0",
+      "year": 2052,
+      "value": 56174,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2052 projeksiyonu"
+    },
+    {
+      "id": "a87561e8bf98",
+      "area": "mus1",
+      "year": 2052,
+      "value": 46849,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2052 projeksiyonu"
+    },
+    {
+      "id": "865c1306e127",
+      "area": "mus2",
+      "year": 2052,
+      "value": 7695,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2052 projeksiyonu"
+    },
+    {
+      "id": "53cfa378dd33",
+      "area": "mus3",
+      "year": 2052,
+      "value": 25477,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2052 projeksiyonu"
+    },
+    {
+      "id": "e262a53a35f5",
+      "area": "mus4",
+      "year": 2052,
+      "value": 330833,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2052 projeksiyonu"
+    },
+    {
+      "id": "c54727efda0e",
+      "area": "mus5",
+      "year": 2052,
+      "value": 15256,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2052 projeksiyonu"
+    },
+    {
+      "id": "a6f2b15afa0e",
+      "area": "mus0",
+      "year": 2053,
+      "value": 56736,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2053 projeksiyonu"
+    },
+    {
+      "id": "9e9a65e8c471",
+      "area": "mus1",
+      "year": 2053,
+      "value": 48255,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2053 projeksiyonu"
+    },
+    {
+      "id": "cef6192f0c49",
+      "area": "mus2",
+      "year": 2053,
+      "value": 7772,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2053 projeksiyonu"
+    },
+    {
+      "id": "df8710b4b0a7",
+      "area": "mus3",
+      "year": 2053,
+      "value": 25732,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2053 projeksiyonu"
+    },
+    {
+      "id": "b1d92ca95a6d",
+      "area": "mus4",
+      "year": 2053,
+      "value": 340394,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2053 projeksiyonu"
+    },
+    {
+      "id": "d604fd144d74",
+      "area": "mus5",
+      "year": 2053,
+      "value": 15433,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2053 projeksiyonu"
+    },
+    {
+      "id": "22d20c4150c8",
+      "area": "mus0",
+      "year": 2054,
+      "value": 57304,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2054 projeksiyonu"
+    },
+    {
+      "id": "8ddbdc3dc860",
+      "area": "mus1",
+      "year": 2054,
+      "value": 49702,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2054 projeksiyonu"
+    },
+    {
+      "id": "0c65a68640fe",
+      "area": "mus2",
+      "year": 2054,
+      "value": 7850,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2054 projeksiyonu"
+    },
+    {
+      "id": "e5c1aff1f7cb",
+      "area": "mus3",
+      "year": 2054,
+      "value": 25989,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2054 projeksiyonu"
+    },
+    {
+      "id": "615b5284ece7",
+      "area": "mus4",
+      "year": 2054,
+      "value": 350232,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2054 projeksiyonu"
+    },
+    {
+      "id": "08cd11f4bb54",
+      "area": "mus5",
+      "year": 2054,
+      "value": 15612,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2054 projeksiyonu"
+    },
+    {
+      "id": "3878fdfc87dd",
+      "area": "mus0",
+      "year": 2055,
+      "value": 57877,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2055 projeksiyonu"
+    },
+    {
+      "id": "52cfe2ca2a4b",
+      "area": "mus1",
+      "year": 2055,
+      "value": 51193,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2055 projeksiyonu"
+    },
+    {
+      "id": "26cd3e8391f0",
+      "area": "mus2",
+      "year": 2055,
+      "value": 7928,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2055 projeksiyonu"
+    },
+    {
+      "id": "644d348eeb98",
+      "area": "mus3",
+      "year": 2055,
+      "value": 26249,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2055 projeksiyonu"
+    },
+    {
+      "id": "fc314ad236d3",
+      "area": "mus4",
+      "year": 2055,
+      "value": 360353,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2055 projeksiyonu"
+    },
+    {
+      "id": "ec38b65922fa",
+      "area": "mus5",
+      "year": 2055,
+      "value": 15793,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2055 projeksiyonu"
+    },
+    {
+      "id": "3197b2b9758d",
+      "area": "mus0",
+      "year": 2056,
+      "value": 58455,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2056 projeksiyonu"
+    },
+    {
+      "id": "737399072ca0",
+      "area": "mus1",
+      "year": 2056,
+      "value": 52729,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2056 projeksiyonu"
+    },
+    {
+      "id": "7755c91e8ed1",
+      "area": "mus2",
+      "year": 2056,
+      "value": 8007,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2056 projeksiyonu"
+    },
+    {
+      "id": "1fff059345dd",
+      "area": "mus3",
+      "year": 2056,
+      "value": 26512,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2056 projeksiyonu"
+    },
+    {
+      "id": "936f43cceac9",
+      "area": "mus4",
+      "year": 2056,
+      "value": 370768,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2056 projeksiyonu"
+    },
+    {
+      "id": "fcca5f61eb98",
+      "area": "mus5",
+      "year": 2056,
+      "value": 15977,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2056 projeksiyonu"
+    },
+    {
+      "id": "ab8845a96614",
+      "area": "mus0",
+      "year": 2057,
+      "value": 59040,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2057 projeksiyonu"
+    },
+    {
+      "id": "4d12e914921c",
+      "area": "mus1",
+      "year": 2057,
+      "value": 54311,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2057 projeksiyonu"
+    },
+    {
+      "id": "ba61d119180b",
+      "area": "mus2",
+      "year": 2057,
+      "value": 8087,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2057 projeksiyonu"
+    },
+    {
+      "id": "cc9cf84b1b84",
+      "area": "mus3",
+      "year": 2057,
+      "value": 26777,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2057 projeksiyonu"
+    },
+    {
+      "id": "cfb406ca61a9",
+      "area": "mus4",
+      "year": 2057,
+      "value": 381483,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2057 projeksiyonu"
+    },
+    {
+      "id": "0a795cfe6176",
+      "area": "mus5",
+      "year": 2057,
+      "value": 16162,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2057 projeksiyonu"
+    },
+    {
+      "id": "3a9ebe8e05a2",
+      "area": "mus0",
+      "year": 2058,
+      "value": 59630,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2058 projeksiyonu"
+    },
+    {
+      "id": "76ad78dbf9da",
+      "area": "mus1",
+      "year": 2058,
+      "value": 55940,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2058 projeksiyonu"
+    },
+    {
+      "id": "176a4f32d353",
+      "area": "mus2",
+      "year": 2058,
+      "value": 8168,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2058 projeksiyonu"
+    },
+    {
+      "id": "b3ea0ccc81d9",
+      "area": "mus3",
+      "year": 2058,
+      "value": 27045,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2058 projeksiyonu"
+    },
+    {
+      "id": "477039b27bb2",
+      "area": "mus4",
+      "year": 2058,
+      "value": 392508,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2058 projeksiyonu"
+    },
+    {
+      "id": "7b69a87e76a2",
+      "area": "mus5",
+      "year": 2058,
+      "value": 16349,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2058 projeksiyonu"
+    },
+    {
+      "id": "1685b7598d7f",
+      "area": "mus0",
+      "year": 2059,
+      "value": 60227,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2059 projeksiyonu"
+    },
+    {
+      "id": "2d0f1c0a7aeb",
+      "area": "mus1",
+      "year": 2059,
+      "value": 57619,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2059 projeksiyonu"
+    },
+    {
+      "id": "da28540cf2a2",
+      "area": "mus2",
+      "year": 2059,
+      "value": 8250,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2059 projeksiyonu"
+    },
+    {
+      "id": "1f5708bcb591",
+      "area": "mus3",
+      "year": 2059,
+      "value": 27315,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2059 projeksiyonu"
+    },
+    {
+      "id": "0692ecd2d814",
+      "area": "mus4",
+      "year": 2059,
+      "value": 403851,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2059 projeksiyonu"
+    },
+    {
+      "id": "1b1e3d6ffeb2",
+      "area": "mus5",
+      "year": 2059,
+      "value": 16539,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2059 projeksiyonu"
+    },
+    {
+      "id": "8f023b710467",
+      "area": "mus0",
+      "year": 2060,
+      "value": 60829,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2060 projeksiyonu"
+    },
+    {
+      "id": "b7ffdabe940d",
+      "area": "mus1",
+      "year": 2060,
+      "value": 59347,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2060 projeksiyonu"
+    },
+    {
+      "id": "63afec4b2547",
+      "area": "mus2",
+      "year": 2060,
+      "value": 8332,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2060 projeksiyonu"
+    },
+    {
+      "id": "ce2ab9f953c6",
+      "area": "mus3",
+      "year": 2060,
+      "value": 27588,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2060 projeksiyonu"
+    },
+    {
+      "id": "dfb571451566",
+      "area": "mus4",
+      "year": 2060,
+      "value": 415522,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2060 projeksiyonu"
+    },
+    {
+      "id": "bc1bccc202e2",
+      "area": "mus5",
+      "year": 2060,
+      "value": 16731,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2060 projeksiyonu"
+    },
+    {
+      "id": "80072b770f4e",
+      "area": "mus0",
+      "year": 2061,
+      "value": 61437,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2061 projeksiyonu"
+    },
+    {
+      "id": "ca3d2aeaba89",
+      "area": "mus1",
+      "year": 2061,
+      "value": 61128,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2061 projeksiyonu"
+    },
+    {
+      "id": "6924f62496df",
+      "area": "mus2",
+      "year": 2061,
+      "value": 8416,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2061 projeksiyonu"
+    },
+    {
+      "id": "f4a06ed2d581",
+      "area": "mus3",
+      "year": 2061,
+      "value": 27864,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2061 projeksiyonu"
+    },
+    {
+      "id": "bdb08cfe367e",
+      "area": "mus4",
+      "year": 2061,
+      "value": 427531,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2061 projeksiyonu"
+    },
+    {
+      "id": "7d2aa6e58161",
+      "area": "mus5",
+      "year": 2061,
+      "value": 16925,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2061 projeksiyonu"
+    },
+    {
+      "id": "dc4805fd6c95",
+      "area": "mus0",
+      "year": 2062,
+      "value": 62052,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2062 projeksiyonu"
+    },
+    {
+      "id": "87b8c2071b21",
+      "area": "mus1",
+      "year": 2062,
+      "value": 62961,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2062 projeksiyonu"
+    },
+    {
+      "id": "0bfde2e1d200",
+      "area": "mus2",
+      "year": 2062,
+      "value": 8500,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2062 projeksiyonu"
+    },
+    {
+      "id": "44d17bb364f2",
+      "area": "mus3",
+      "year": 2062,
+      "value": 28143,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2062 projeksiyonu"
+    },
+    {
+      "id": "4cb955fe3e23",
+      "area": "mus4",
+      "year": 2062,
+      "value": 439887,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2062 projeksiyonu"
+    },
+    {
+      "id": "2836217b6559",
+      "area": "mus5",
+      "year": 2062,
+      "value": 17121,
+      "kind": "population",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu, 2062 projeksiyonu"
+    }
+  ],
+  "waste": [
+    {
+      "id": "4beab5175a2c",
+      "area": "*",
+      "year": 2025,
+      "value": 0.946,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B16, projeksiyon test serisi"
+    },
+    {
+      "id": "2a9e66c2eab8",
+      "area": "*",
+      "year": 2026,
+      "value": 0.952,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B17, projeksiyon test serisi"
+    },
+    {
+      "id": "9191637cb3d6",
+      "area": "*",
+      "year": 2027,
+      "value": 0.958,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B18, projeksiyon test serisi"
+    },
+    {
+      "id": "280f0060aa1e",
+      "area": "*",
+      "year": 2028,
+      "value": 0.965,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B19, projeksiyon test serisi"
+    },
+    {
+      "id": "fe1fd455f6ca",
+      "area": "*",
+      "year": 2029,
+      "value": 0.972,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B20, projeksiyon test serisi"
+    },
+    {
+      "id": "edc8d55f531d",
+      "area": "*",
+      "year": 2030,
+      "value": 0.979,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B21, projeksiyon test serisi"
+    },
+    {
+      "id": "ca435cfd98af",
+      "area": "*",
+      "year": 2031,
+      "value": 0.986,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B22, projeksiyon test serisi"
+    },
+    {
+      "id": "302b983070ea",
+      "area": "*",
+      "year": 2032,
+      "value": 0.993,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B23, projeksiyon test serisi"
+    },
+    {
+      "id": "7ae81e0f143e",
+      "area": "*",
+      "year": 2033,
+      "value": 1,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B24, projeksiyon test serisi"
+    },
+    {
+      "id": "a8b1eebb2638",
+      "area": "*",
+      "year": 2034,
+      "value": 1.007,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B25, projeksiyon test serisi"
+    },
+    {
+      "id": "0c50ffc6c24c",
+      "area": "*",
+      "year": 2035,
+      "value": 1.014,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B26, projeksiyon test serisi"
+    },
+    {
+      "id": "4dfc7178d54a",
+      "area": "*",
+      "year": 2036,
+      "value": 1.021,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B27, projeksiyon test serisi"
+    },
+    {
+      "id": "5f9076e0d3ce",
+      "area": "*",
+      "year": 2037,
+      "value": 1.028,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B28, projeksiyon test serisi"
+    },
+    {
+      "id": "754edf58e8b3",
+      "area": "*",
+      "year": 2038,
+      "value": 1.035,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B29, projeksiyon test serisi"
+    },
+    {
+      "id": "7db35207f8d0",
+      "area": "*",
+      "year": 2039,
+      "value": 1.042,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B30, projeksiyon test serisi"
+    },
+    {
+      "id": "b6d6fe4e41b2",
+      "area": "*",
+      "year": 2040,
+      "value": 1.049,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B31, projeksiyon test serisi"
+    },
+    {
+      "id": "9c3ed1144d19",
+      "area": "*",
+      "year": 2041,
+      "value": 1.056,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B32, projeksiyon test serisi"
+    },
+    {
+      "id": "5a95e202b9fe",
+      "area": "*",
+      "year": 2042,
+      "value": 1.063,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B33, projeksiyon test serisi"
+    },
+    {
+      "id": "e142a43ca8f3",
+      "area": "*",
+      "year": 2043,
+      "value": 1.07,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B34, projeksiyon test serisi"
+    },
+    {
+      "id": "da12ac365c90",
+      "area": "*",
+      "year": 2044,
+      "value": 1.077,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B35, projeksiyon test serisi"
+    },
+    {
+      "id": "7aa7fd57ee8f",
+      "area": "*",
+      "year": 2045,
+      "value": 1.084,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B36, projeksiyon test serisi"
+    },
+    {
+      "id": "426ed44589c7",
+      "area": "*",
+      "year": 2046,
+      "value": 1.091,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B37, projeksiyon test serisi"
+    },
+    {
+      "id": "fd7456dd9927",
+      "area": "*",
+      "year": 2047,
+      "value": 1.098,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B38, projeksiyon test serisi"
+    },
+    {
+      "id": "31c92c5cdad2",
+      "area": "*",
+      "year": 2048,
+      "value": 1.105,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B39, projeksiyon test serisi"
+    },
+    {
+      "id": "924bc7183d6e",
+      "area": "*",
+      "year": 2049,
+      "value": 1.113,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B40, projeksiyon test serisi"
+    },
+    {
+      "id": "f88dade059f0",
+      "area": "*",
+      "year": 2050,
+      "value": 1.121,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B41, projeksiyon test serisi"
+    },
+    {
+      "id": "ab1b5138f83f",
+      "area": "*",
+      "year": 2051,
+      "value": 1.129,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B42, projeksiyon test serisi"
+    },
+    {
+      "id": "20c2345462d3",
+      "area": "*",
+      "year": 2052,
+      "value": 1.137,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B43, projeksiyon test serisi"
+    },
+    {
+      "id": "2a295c7c88d4",
+      "area": "*",
+      "year": 2053,
+      "value": 1.145,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B44, projeksiyon test serisi"
+    },
+    {
+      "id": "b044489b6784",
+      "area": "*",
+      "year": 2054,
+      "value": 1.153,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B45, projeksiyon test serisi"
+    },
+    {
+      "id": "77c2ee7a9f06",
+      "area": "*",
+      "year": 2055,
+      "value": 1.161,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B46, projeksiyon test serisi"
+    },
+    {
+      "id": "653a9d15f494",
+      "area": "*",
+      "year": 2056,
+      "value": 1.169,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B47, projeksiyon test serisi"
+    },
+    {
+      "id": "c2c268e2d713",
+      "area": "*",
+      "year": 2057,
+      "value": 1.177,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B48, projeksiyon test serisi"
+    },
+    {
+      "id": "c20773ad09c7",
+      "area": "*",
+      "year": 2058,
+      "value": 1.185,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B49, projeksiyon test serisi"
+    },
+    {
+      "id": "177088328702",
+      "area": "*",
+      "year": 2059,
+      "value": 1.193,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B50, projeksiyon test serisi"
+    },
+    {
+      "id": "ae831909c3b5",
+      "area": "*",
+      "year": 2060,
+      "value": 1.201,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B51, projeksiyon test serisi"
+    },
+    {
+      "id": "55f6a458d352",
+      "area": "*",
+      "year": 2061,
+      "value": 1.209,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B52, projeksiyon test serisi"
+    },
+    {
+      "id": "7608fcd9aa6d",
+      "area": "*",
+      "year": 2062,
+      "value": 1.217,
+      "kind": "q",
+      "enabled": true,
+      "source": "Örnek Projeksiyon.xlsx / 3-Atık Projeksiyonu!B53, projeksiyon test serisi"
+    },
+    {
+      "id": "b74319eda5ee",
+      "area": "*",
+      "year": 2001,
+      "value": 0.66,
+      "kind": "q",
+      "source": "TÜİK MEDAS — muş_pivot-atık.xls / Sheet0!5, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "50db7f7589dc",
+      "area": "*",
+      "year": 2002,
+      "value": 0.65,
+      "kind": "q",
+      "source": "TÜİK MEDAS — muş_pivot-atık.xls / Sheet0!6, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "b56636de82e2",
+      "area": "*",
+      "year": 2003,
+      "value": 0.81,
+      "kind": "q",
+      "source": "TÜİK MEDAS — muş_pivot-atık.xls / Sheet0!7, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "e7f45ea1e6c7",
+      "area": "*",
+      "year": 2004,
+      "value": 0.77,
+      "kind": "q",
+      "source": "TÜİK MEDAS — muş_pivot-atık.xls / Sheet0!8, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "27e107ee7689",
+      "area": "*",
+      "year": 2006,
+      "value": 0.85,
+      "kind": "q",
+      "source": "TÜİK MEDAS — muş_pivot-atık.xls / Sheet0!9, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "935d6d28f018",
+      "area": "*",
+      "year": 2008,
+      "value": 0.7,
+      "kind": "q",
+      "source": "TÜİK MEDAS — muş_pivot-atık.xls / Sheet0!10, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "1e2dff703085",
+      "area": "*",
+      "year": 2010,
+      "value": 0.74,
+      "kind": "q",
+      "source": "TÜİK MEDAS — muş_pivot-atık.xls / Sheet0!11, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "adf0eabe5371",
+      "area": "*",
+      "year": 2012,
+      "value": 0.82,
+      "kind": "q",
+      "source": "TÜİK MEDAS — muş_pivot-atık.xls / Sheet0!12, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "bf7c81eae727",
+      "area": "*",
+      "year": 2014,
+      "value": 0.88,
+      "kind": "q",
+      "source": "TÜİK MEDAS — muş_pivot-atık.xls / Sheet0!13, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "15c15c2ae3e2",
+      "area": "*",
+      "year": 2016,
+      "value": 0.86,
+      "kind": "q",
+      "source": "TÜİK MEDAS — muş_pivot-atık.xls / Sheet0!14, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "eb1a34125c1b",
+      "area": "*",
+      "year": 2018,
+      "value": 0.85,
+      "kind": "q",
+      "source": "TÜİK MEDAS — muş_pivot-atık.xls / Sheet0!15, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "690d6e371699",
+      "area": "*",
+      "year": 2020,
+      "value": 0.85,
+      "kind": "q",
+      "source": "TÜİK MEDAS — muş_pivot-atık.xls / Sheet0!16, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "c3fb8f098fb4",
+      "area": "*",
+      "year": 2022,
+      "value": 0.97,
+      "kind": "q",
+      "source": "TÜİK MEDAS — muş_pivot-atık.xls / Sheet0!17, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "a76da5709831",
+      "area": "*",
+      "year": 2024,
+      "value": 0.94,
+      "kind": "q",
+      "source": "TÜİK MEDAS — muş_pivot-atık.xls / Sheet0!18, sütun 4",
+      "enabled": true
+    }
+  ],
+  "profiles": [
+    {
+      "name": "2026 örnek yıllık ortalama",
+      "weight": 1,
+      "source": "Örnek Projeksiyon.xlsx / 2-Karakterizasyon!X3:X20",
+      "values": [
+        35.7,
+        5.82,
+        1.8900000000000001,
+        2.53,
+        1.83,
+        4.19,
+        2.91,
+        0.73,
+        0.15,
+        4.95,
+        0,
+        3.64,
+        0,
+        0,
+        0,
+        27.11,
+        8.55,
+        0
+      ]
+    }
+  ],
+  "capture": [
+    0,
+    75.37688442211055,
+    75.37688442211055,
+    75.37688442211055,
+    75.37688442211055,
+    75.37688442211055,
+    75.37688442211055,
+    75.37688442211055,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capture_source": "§9.5 sınama: 2026 toplam atığın %15’i ambalaj içerisinde oransal dağıtım; nitelikli sıfır atık belge hesabı değildir.",
+  "facilities": [
+    {
+      "id": "ayri",
+      "name": "Ayrı toplama — alıcı kanıtı eksik",
+      "kind": "Harici geri kazanım",
+      "included": true,
+      "start": 2026,
+      "end": 2062,
+      "capacity": 1000000,
+      "unit": "t/yıl",
+      "days": null,
+      "hours": null,
+      "schedule": [],
+      "components": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "verified": false,
+      "source": "SENTETİK işlev testi — proje tasarım kapasitesi veya saha verisi değildir.",
+      "params": {}
+    },
+    {
+      "id": "ma",
+      "name": "Mekanik ayırma — test",
+      "kind": "Mekanik ayırma",
+      "included": true,
+      "start": 2026,
+      "end": 2062,
+      "capacity": 1000000,
+      "unit": "t/yıl",
+      "days": null,
+      "hours": null,
+      "schedule": [],
+      "components": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "verified": false,
+      "source": "SENTETİK işlev testi — proje tasarım kapasitesi veya saha verisi değildir.",
+      "params": {
+        "rates": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "ko",
+      "name": "Kompost — yaş kütle testi",
+      "kind": "Kompost",
+      "included": true,
+      "start": 2026,
+      "end": 2062,
+      "capacity": 1000000,
+      "unit": "t/yıl",
+      "days": null,
+      "hours": null,
+      "schedule": [],
+      "components": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "verified": false,
+      "source": "SENTETİK işlev testi — proje tasarım kapasitesi veya saha verisi değildir.",
+      "params": {
+        "model": "Yaş kütle",
+        "pre": 20,
+        "product": 28,
+        "secondary": 0,
+        "loss": 27
+      }
+    },
+    {
+      "id": "dd",
+      "name": "Depolama — koşullu test",
+      "kind": "Düzenli depolama",
+      "included": true,
+      "start": 2026,
+      "end": 2062,
+      "capacity": 1000000,
+      "unit": "t/yıl",
+      "days": null,
+      "hours": null,
+      "schedule": [],
+      "components": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "verified": false,
+      "source": "SENTETİK işlev testi — proje tasarım kapasitesi veya saha verisi değildir.",
+      "params": {
+        "density": 0.8,
+        "cover": 10,
+        "lot_volume": 5000000,
+        "initial_volume": 0,
+        "history": []
+      }
+    },
+    {
+      "id": "aty",
+      "name": "ATY — seçilmemiş",
+      "kind": "ATY",
+      "included": false,
+      "start": 2030,
+      "end": 2062,
+      "capacity": 1000000,
+      "unit": "t/yıl",
+      "days": null,
+      "hours": null,
+      "schedule": [],
+      "components": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "verified": false,
+      "source": "SENTETİK işlev testi — proje tasarım kapasitesi veya saha verisi değildir.",
+      "params": {}
+    },
+    {
+      "id": "bm",
+      "name": "Biyometanizasyon — seçilmemiş",
+      "kind": "Biyometanizasyon",
+      "included": false,
+      "start": 2026,
+      "end": 2062,
+      "capacity": 1000000,
+      "unit": "t/yıl",
+      "days": null,
+      "hours": null,
+      "schedule": [],
+      "components": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "verified": false,
+      "source": "SENTETİK işlev testi — proje tasarım kapasitesi veya saha verisi değildir.",
+      "params": {}
+    },
+    {
+      "id": "bk",
+      "name": "Biyokurutma — seçilmemiş",
+      "kind": "Biyokurutma",
+      "included": false,
+      "start": 2026,
+      "end": 2062,
+      "capacity": 1000000,
+      "unit": "t/yıl",
+      "days": null,
+      "hours": null,
+      "schedule": [],
+      "components": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "verified": false,
+      "source": "SENTETİK işlev testi — proje tasarım kapasitesi veya saha verisi değildir.",
+      "params": {}
+    },
+    {
+      "id": "dg",
+      "name": "Depo gazı — sentetik sınama",
+      "kind": "Depo gazı/enerji",
+      "included": true,
+      "start": 2026,
+      "end": 2062,
+      "capacity": 1000000,
+      "unit": "t/yıl",
+      "days": null,
+      "hours": null,
+      "schedule": [],
+      "components": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "verified": false,
+      "source": "SENTETİK işlev testi — proje tasarım kapasitesi veya saha verisi değildir.",
+      "params": {
+        "site": "dd",
+        "L0": 100,
+        "k": 0.1,
+        "methane": 55,
+        "collection": 70,
+        "motor_share": 100,
+        "aid": 36,
+        "electric": 41,
+        "motor_hours": 8000,
+        "own_kwh": 0
+      }
+    },
+    {
+      "id": "ss",
+      "name": "Sızıntı suyu — sentetik sınama",
+      "kind": "Sızıntı suyu/arıtma",
+      "included": true,
+      "start": 2026,
+      "end": 2062,
+      "capacity": 1000000,
+      "unit": "t/yıl",
+      "days": null,
+      "hours": null,
+      "schedule": [],
+      "components": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "verified": false,
+      "source": "SENTETİK işlev testi — proje tasarım kapasitesi veya saha verisi değildir.",
+      "params": {
+        "site": "dd",
+        "active_area": 410,
+        "closed_area": 0,
+        "pond_area": 606,
+        "runoff_active": 10,
+        "runoff_closed": 80,
+        "other_m3_day": 0.8,
+        "waste_water_m3_year": 0,
+        "treat_m3_day": 10,
+        "initial_storage": 0,
+        "pond_capacity": 1000,
+        "rain_mm": [
+          45,
+          45,
+          40,
+          40,
+          30,
+          20,
+          10,
+          10,
+          20,
+          30,
+          40,
+          45
+        ],
+        "evap_mm": [
+          10,
+          10,
+          15,
+          20,
+          30,
+          30,
+          30,
+          30,
+          20,
+          15,
+          10,
+          10
+        ]
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "5d3c564906af",
+      "source": "AYRI",
+      "stream": "Atık",
+      "target": "ayri",
+      "component": -1,
+      "share": 100,
+      "mode": "kalan",
+      "priority": 1
+    },
+    {
+      "id": "f428941ded1d",
+      "source": "KARIŞIK",
+      "stream": "Atık",
+      "target": "ma",
+      "component": -1,
+      "share": 100,
+      "mode": "kalan",
+      "priority": 1
+    },
+    {
+      "id": "978dc6000c44",
+      "source": "ma",
+      "stream": "Bakiye",
+      "target": "ko",
+      "component": 0,
+      "share": 59.27299731123101,
+      "mode": "pay",
+      "priority": 1
+    },
+    {
+      "id": "a09654ce6950",
+      "source": "ma",
+      "stream": "Bakiye",
+      "target": "dd",
+      "component": 0,
+      "share": 100,
+      "mode": "kalan",
+      "priority": 2
+    },
+    {
+      "id": "1629f170904d",
+      "source": "ma",
+      "stream": "Bakiye",
+      "target": "ko",
+      "component": 13,
+      "share": 59.27299731123101,
+      "mode": "pay",
+      "priority": 1
+    },
+    {
+      "id": "d4fbcc702bd4",
+      "source": "ma",
+      "stream": "Bakiye",
+      "target": "dd",
+      "component": 13,
+      "share": 100,
+      "mode": "kalan",
+      "priority": 2
+    },
+    {
+      "id": "ee5887e065db",
+      "source": "ma",
+      "stream": "Bakiye",
+      "target": "dd",
+      "component": 15,
+      "share": 100,
+      "mode": "kalan",
+      "priority": 1
+    },
+    {
+      "id": "af6da1a9c3f0",
+      "source": "ma",
+      "stream": "Bakiye",
+      "target": "dd",
+      "component": 17,
+      "share": 100,
+      "mode": "kalan",
+      "priority": 1
+    },
+    {
+      "id": "ba777e62af87",
+      "source": "ko",
+      "stream": "Ön işlem reddi",
+      "target": "dd",
+      "component": -1,
+      "share": 100,
+      "mode": "kalan",
+      "priority": 1
+    },
+    {
+      "id": "2a01fdb1f736",
+      "source": "ko",
+      "stream": "Ürün",
+      "target": "dd",
+      "component": -1,
+      "share": 100,
+      "mode": "kalan",
+      "priority": 1
+    },
+    {
+      "id": "e1b3cd6084ec",
+      "source": "ko",
+      "stream": "Bakiye",
+      "target": "dd",
+      "component": -1,
+      "share": 100,
+      "mode": "kalan",
+      "priority": 1
+    },
+    {
+      "id": "f8ea979a8dee",
+      "source": "ko",
+      "stream": "İkinci ürün",
+      "target": "dd",
+      "component": -1,
+      "share": 100,
+      "mode": "kalan",
+      "priority": 1
+    }
+  ],
+  "legal_reviews": [],
+  "finances": [],
+  "note": "Örnek projeksiyondaki nüfus ve özgül atık değerleri. 2026 hesap testi; diğer yıllarda aynı test yönlendirmesi. Tesis kapasitesi, örtü, gaz ve su katsayıları sentetik işlev testi, gerçek proje kararı değildir. Açık yanabilir/ambalaj rotası bilinçli testtir; kullanıcı alıcı seçmelidir.",
+  "rounding": "Excel karşılaştırma",
+  "revision": 0
+}

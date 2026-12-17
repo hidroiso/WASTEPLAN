@@ -1,0 +1,1240 @@
+{
+  "schema": 2,
+  "id": "b6f87b03dbe1",
+  "name": "Uşak — aktarılan MEDAS veri seti",
+  "location": "Uşak",
+  "start": 2026,
+  "end": 2062,
+  "method": "İLBANK",
+  "waste_growth": null,
+  "growth_source": "",
+  "areas": [
+    {
+      "id": "usak0",
+      "name": "Uşak(Banaz)-1170",
+      "code": "1170",
+      "coverage": 100,
+      "method": ""
+    },
+    {
+      "id": "usak1",
+      "name": "Uşak(Eşme)-1323",
+      "code": "1323",
+      "coverage": 100,
+      "method": ""
+    },
+    {
+      "id": "usak2",
+      "name": "Uşak(Karahallı)-1436",
+      "code": "1436",
+      "coverage": 100,
+      "method": ""
+    },
+    {
+      "id": "usak3",
+      "name": "Uşak(Merkez)-1704",
+      "code": "1704",
+      "coverage": 100,
+      "method": ""
+    },
+    {
+      "id": "usak4",
+      "name": "Uşak(Sivaslı)-1629",
+      "code": "1629",
+      "coverage": 100,
+      "method": ""
+    },
+    {
+      "id": "usak5",
+      "name": "Uşak(Ulubey)-1697",
+      "code": "1697",
+      "coverage": 100,
+      "method": ""
+    }
+  ],
+  "population": [
+    {
+      "id": "fb8974e850b8",
+      "area": "usak0",
+      "year": 2007,
+      "value": 38594,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C6",
+      "enabled": true
+    },
+    {
+      "id": "781e7bc8ddae",
+      "area": "usak1",
+      "year": 2007,
+      "value": 36732,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C7",
+      "enabled": true
+    },
+    {
+      "id": "a89574958194",
+      "area": "usak2",
+      "year": 2007,
+      "value": 12614,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C8",
+      "enabled": true
+    },
+    {
+      "id": "b406ac192a0f",
+      "area": "usak3",
+      "year": 2007,
+      "value": 209033,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C9",
+      "enabled": true
+    },
+    {
+      "id": "060078a6a6b2",
+      "area": "usak4",
+      "year": 2007,
+      "value": 21827,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C10",
+      "enabled": true
+    },
+    {
+      "id": "2ab0187ffe8a",
+      "area": "usak5",
+      "year": 2007,
+      "value": 15315,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C11",
+      "enabled": true
+    },
+    {
+      "id": "42fd9c916747",
+      "area": "usak0",
+      "year": 2008,
+      "value": 38393,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C12",
+      "enabled": true
+    },
+    {
+      "id": "03c420bed30c",
+      "area": "usak1",
+      "year": 2008,
+      "value": 36370,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C13",
+      "enabled": true
+    },
+    {
+      "id": "dc73968e5753",
+      "area": "usak2",
+      "year": 2008,
+      "value": 12502,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C14",
+      "enabled": true
+    },
+    {
+      "id": "7e4be7a4d5d8",
+      "area": "usak3",
+      "year": 2008,
+      "value": 209912,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C15",
+      "enabled": true
+    },
+    {
+      "id": "4fb67459d292",
+      "area": "usak4",
+      "year": 2008,
+      "value": 21658,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C16",
+      "enabled": true
+    },
+    {
+      "id": "b863c9a05a3d",
+      "area": "usak5",
+      "year": 2008,
+      "value": 15276,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C17",
+      "enabled": true
+    },
+    {
+      "id": "89a3ba11818c",
+      "area": "usak0",
+      "year": 2009,
+      "value": 38057,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C18",
+      "enabled": true
+    },
+    {
+      "id": "7921fe2bc58a",
+      "area": "usak1",
+      "year": 2009,
+      "value": 36161,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C19",
+      "enabled": true
+    },
+    {
+      "id": "ee4c0f0f9eb7",
+      "area": "usak2",
+      "year": 2009,
+      "value": 12167,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C20",
+      "enabled": true
+    },
+    {
+      "id": "3987eeadb05d",
+      "area": "usak3",
+      "year": 2009,
+      "value": 212859,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C21",
+      "enabled": true
+    },
+    {
+      "id": "6e23eee78b8b",
+      "area": "usak4",
+      "year": 2009,
+      "value": 21704,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C22",
+      "enabled": true
+    },
+    {
+      "id": "129ad0564fd3",
+      "area": "usak5",
+      "year": 2009,
+      "value": 14912,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C23",
+      "enabled": true
+    },
+    {
+      "id": "953bbe4ea9cf",
+      "area": "usak0",
+      "year": 2010,
+      "value": 37488,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C24",
+      "enabled": true
+    },
+    {
+      "id": "0add7361bdf3",
+      "area": "usak1",
+      "year": 2010,
+      "value": 36320,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C25",
+      "enabled": true
+    },
+    {
+      "id": "1d06c1dae644",
+      "area": "usak2",
+      "year": 2010,
+      "value": 11750,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C26",
+      "enabled": true
+    },
+    {
+      "id": "d011eb1fcac7",
+      "area": "usak3",
+      "year": 2010,
+      "value": 216172,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C27",
+      "enabled": true
+    },
+    {
+      "id": "2f959c20309f",
+      "area": "usak4",
+      "year": 2010,
+      "value": 21705,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C28",
+      "enabled": true
+    },
+    {
+      "id": "1f3dbdf50f28",
+      "area": "usak5",
+      "year": 2010,
+      "value": 14584,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C29",
+      "enabled": true
+    },
+    {
+      "id": "3f30dd2e7797",
+      "area": "usak0",
+      "year": 2011,
+      "value": 37405,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C30",
+      "enabled": true
+    },
+    {
+      "id": "367385c3e268",
+      "area": "usak1",
+      "year": 2011,
+      "value": 36246,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C31",
+      "enabled": true
+    },
+    {
+      "id": "12c558a83e9f",
+      "area": "usak2",
+      "year": 2011,
+      "value": 11353,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C32",
+      "enabled": true
+    },
+    {
+      "id": "0e42a478c6df",
+      "area": "usak3",
+      "year": 2011,
+      "value": 218953,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C33",
+      "enabled": true
+    },
+    {
+      "id": "111e398209af",
+      "area": "usak4",
+      "year": 2011,
+      "value": 21520,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C34",
+      "enabled": true
+    },
+    {
+      "id": "086192b84813",
+      "area": "usak5",
+      "year": 2011,
+      "value": 14254,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C35",
+      "enabled": true
+    },
+    {
+      "id": "0749e1f5d398",
+      "area": "usak0",
+      "year": 2012,
+      "value": 36959,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C36",
+      "enabled": true
+    },
+    {
+      "id": "71975ed31f90",
+      "area": "usak1",
+      "year": 2012,
+      "value": 36073,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C37",
+      "enabled": true
+    },
+    {
+      "id": "67b549d6925b",
+      "area": "usak2",
+      "year": 2012,
+      "value": 11195,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C38",
+      "enabled": true
+    },
+    {
+      "id": "85b8f73d182f",
+      "area": "usak3",
+      "year": 2012,
+      "value": 222484,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C39",
+      "enabled": true
+    },
+    {
+      "id": "58bb5132c17b",
+      "area": "usak4",
+      "year": 2012,
+      "value": 21366,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C40",
+      "enabled": true
+    },
+    {
+      "id": "69e518977377",
+      "area": "usak5",
+      "year": 2012,
+      "value": 14192,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C41",
+      "enabled": true
+    },
+    {
+      "id": "9da623a1ce19",
+      "area": "usak0",
+      "year": 2013,
+      "value": 37009,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C42",
+      "enabled": true
+    },
+    {
+      "id": "8f66fef5d45c",
+      "area": "usak1",
+      "year": 2013,
+      "value": 36184,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C43",
+      "enabled": true
+    },
+    {
+      "id": "03524809fc0b",
+      "area": "usak2",
+      "year": 2013,
+      "value": 11283,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C44",
+      "enabled": true
+    },
+    {
+      "id": "bc089c0b9144",
+      "area": "usak3",
+      "year": 2013,
+      "value": 226583,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C45",
+      "enabled": true
+    },
+    {
+      "id": "68ea597b517a",
+      "area": "usak4",
+      "year": 2013,
+      "value": 21428,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C46",
+      "enabled": true
+    },
+    {
+      "id": "d2277de7597b",
+      "area": "usak5",
+      "year": 2013,
+      "value": 14021,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C47",
+      "enabled": true
+    },
+    {
+      "id": "7bf236ba0c02",
+      "area": "usak0",
+      "year": 2014,
+      "value": 36609,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C48",
+      "enabled": true
+    },
+    {
+      "id": "116a6ae69623",
+      "area": "usak1",
+      "year": 2014,
+      "value": 35749,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C49",
+      "enabled": true
+    },
+    {
+      "id": "5efe906aa055",
+      "area": "usak2",
+      "year": 2014,
+      "value": 10769,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C50",
+      "enabled": true
+    },
+    {
+      "id": "2a32101ca8c2",
+      "area": "usak3",
+      "year": 2014,
+      "value": 231563,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C51",
+      "enabled": true
+    },
+    {
+      "id": "faa02d17dc67",
+      "area": "usak4",
+      "year": 2014,
+      "value": 21122,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C52",
+      "enabled": true
+    },
+    {
+      "id": "719731503838",
+      "area": "usak5",
+      "year": 2014,
+      "value": 13647,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C53",
+      "enabled": true
+    },
+    {
+      "id": "4e404bc9f964",
+      "area": "usak0",
+      "year": 2015,
+      "value": 36325,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C54",
+      "enabled": true
+    },
+    {
+      "id": "57bc3439c84f",
+      "area": "usak1",
+      "year": 2015,
+      "value": 35544,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C55",
+      "enabled": true
+    },
+    {
+      "id": "e35301ea36c7",
+      "area": "usak2",
+      "year": 2015,
+      "value": 10624,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C56",
+      "enabled": true
+    },
+    {
+      "id": "f0a7ae70b955",
+      "area": "usak3",
+      "year": 2015,
+      "value": 236301,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C57",
+      "enabled": true
+    },
+    {
+      "id": "a5a4e2fba3c0",
+      "area": "usak4",
+      "year": 2015,
+      "value": 20883,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C58",
+      "enabled": true
+    },
+    {
+      "id": "836a4236b01f",
+      "area": "usak5",
+      "year": 2015,
+      "value": 13371,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C59",
+      "enabled": true
+    },
+    {
+      "id": "73a61f479b26",
+      "area": "usak0",
+      "year": 2016,
+      "value": 36343,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C60",
+      "enabled": true
+    },
+    {
+      "id": "5005b030e031",
+      "area": "usak1",
+      "year": 2016,
+      "value": 35464,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C61",
+      "enabled": true
+    },
+    {
+      "id": "d02b860c022d",
+      "area": "usak2",
+      "year": 2016,
+      "value": 10365,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C62",
+      "enabled": true
+    },
+    {
+      "id": "c89d86ca2fd4",
+      "area": "usak3",
+      "year": 2016,
+      "value": 242566,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C63",
+      "enabled": true
+    },
+    {
+      "id": "6eb0625239b9",
+      "area": "usak4",
+      "year": 2016,
+      "value": 20863,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C64",
+      "enabled": true
+    },
+    {
+      "id": "7c72ddf299b6",
+      "area": "usak5",
+      "year": 2016,
+      "value": 13135,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C65",
+      "enabled": true
+    },
+    {
+      "id": "0dbcf308ce28",
+      "area": "usak0",
+      "year": 2017,
+      "value": 36098,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C66",
+      "enabled": true
+    },
+    {
+      "id": "1408c3504cac",
+      "area": "usak1",
+      "year": 2017,
+      "value": 35195,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C67",
+      "enabled": true
+    },
+    {
+      "id": "f3fd7de2364d",
+      "area": "usak2",
+      "year": 2017,
+      "value": 10241,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C68",
+      "enabled": true
+    },
+    {
+      "id": "8040b3aa2205",
+      "area": "usak3",
+      "year": 2017,
+      "value": 250006,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C69",
+      "enabled": true
+    },
+    {
+      "id": "438700c02e9a",
+      "area": "usak4",
+      "year": 2017,
+      "value": 20621,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C70",
+      "enabled": true
+    },
+    {
+      "id": "830e0d63672d",
+      "area": "usak5",
+      "year": 2017,
+      "value": 12810,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C71",
+      "enabled": true
+    },
+    {
+      "id": "35077237ba53",
+      "area": "usak0",
+      "year": 2018,
+      "value": 36373,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C72",
+      "enabled": true
+    },
+    {
+      "id": "49b5907fb15e",
+      "area": "usak1",
+      "year": 2018,
+      "value": 34932,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C73",
+      "enabled": true
+    },
+    {
+      "id": "0fc4cc52778a",
+      "area": "usak2",
+      "year": 2018,
+      "value": 10457,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C74",
+      "enabled": true
+    },
+    {
+      "id": "64063c5fa5e6",
+      "area": "usak3",
+      "year": 2018,
+      "value": 252044,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C75",
+      "enabled": true
+    },
+    {
+      "id": "ebc73bd03cea",
+      "area": "usak4",
+      "year": 2018,
+      "value": 20753,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C76",
+      "enabled": true
+    },
+    {
+      "id": "f43bdc086cef",
+      "area": "usak5",
+      "year": 2018,
+      "value": 12955,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C77",
+      "enabled": true
+    },
+    {
+      "id": "f6fe5b09471d",
+      "area": "usak0",
+      "year": 2019,
+      "value": 35778,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C78",
+      "enabled": true
+    },
+    {
+      "id": "931e921371a2",
+      "area": "usak1",
+      "year": 2019,
+      "value": 34888,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C79",
+      "enabled": true
+    },
+    {
+      "id": "329d5c0ed7df",
+      "area": "usak2",
+      "year": 2019,
+      "value": 10139,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C80",
+      "enabled": true
+    },
+    {
+      "id": "0fb1eac3cacd",
+      "area": "usak3",
+      "year": 2019,
+      "value": 256669,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C81",
+      "enabled": true
+    },
+    {
+      "id": "6ef687addfe0",
+      "area": "usak4",
+      "year": 2019,
+      "value": 20387,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C82",
+      "enabled": true
+    },
+    {
+      "id": "9fd9ad080283",
+      "area": "usak5",
+      "year": 2019,
+      "value": 12648,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C83",
+      "enabled": true
+    },
+    {
+      "id": "81baf9880248",
+      "area": "usak0",
+      "year": 2020,
+      "value": 35647,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C84",
+      "enabled": true
+    },
+    {
+      "id": "712489692ccc",
+      "area": "usak1",
+      "year": 2020,
+      "value": 34991,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C85",
+      "enabled": true
+    },
+    {
+      "id": "c4b2a9e4ae03",
+      "area": "usak2",
+      "year": 2020,
+      "value": 10046,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C86",
+      "enabled": true
+    },
+    {
+      "id": "78d7cde0f43f",
+      "area": "usak3",
+      "year": 2020,
+      "value": 256050,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C87",
+      "enabled": true
+    },
+    {
+      "id": "6189c6bfd09d",
+      "area": "usak4",
+      "year": 2020,
+      "value": 20349,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C88",
+      "enabled": true
+    },
+    {
+      "id": "03e005fede06",
+      "area": "usak5",
+      "year": 2020,
+      "value": 12350,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C89",
+      "enabled": true
+    },
+    {
+      "id": "fcc670f5785d",
+      "area": "usak0",
+      "year": 2021,
+      "value": 35594,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C90",
+      "enabled": true
+    },
+    {
+      "id": "18e5a9431efd",
+      "area": "usak1",
+      "year": 2021,
+      "value": 34703,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C91",
+      "enabled": true
+    },
+    {
+      "id": "1439e51b413a",
+      "area": "usak2",
+      "year": 2021,
+      "value": 9782,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C92",
+      "enabled": true
+    },
+    {
+      "id": "6ad5c1fcf5c1",
+      "area": "usak3",
+      "year": 2021,
+      "value": 260843,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C93",
+      "enabled": true
+    },
+    {
+      "id": "188fe844d24d",
+      "area": "usak4",
+      "year": 2021,
+      "value": 20006,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C94",
+      "enabled": true
+    },
+    {
+      "id": "b33eb34e3e08",
+      "area": "usak5",
+      "year": 2021,
+      "value": 12255,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C95",
+      "enabled": true
+    },
+    {
+      "id": "f83209dc32d8",
+      "area": "usak0",
+      "year": 2022,
+      "value": 35181,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C96",
+      "enabled": true
+    },
+    {
+      "id": "a0a9342ed186",
+      "area": "usak1",
+      "year": 2022,
+      "value": 34312,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C97",
+      "enabled": true
+    },
+    {
+      "id": "e061eb704adf",
+      "area": "usak2",
+      "year": 2022,
+      "value": 9664,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C98",
+      "enabled": true
+    },
+    {
+      "id": "138d6d782301",
+      "area": "usak3",
+      "year": 2022,
+      "value": 264540,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C99",
+      "enabled": true
+    },
+    {
+      "id": "e5b6398dc639",
+      "area": "usak4",
+      "year": 2022,
+      "value": 19733,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C100",
+      "enabled": true
+    },
+    {
+      "id": "98030d9c002e",
+      "area": "usak5",
+      "year": 2022,
+      "value": 12024,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C101",
+      "enabled": true
+    },
+    {
+      "id": "ab8150254792",
+      "area": "usak0",
+      "year": 2023,
+      "value": 35313,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C102",
+      "enabled": true
+    },
+    {
+      "id": "8c30407c708c",
+      "area": "usak1",
+      "year": 2023,
+      "value": 34692,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C103",
+      "enabled": true
+    },
+    {
+      "id": "cba7f3926d26",
+      "area": "usak2",
+      "year": 2023,
+      "value": 9884,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C104",
+      "enabled": true
+    },
+    {
+      "id": "3c4655764a87",
+      "area": "usak3",
+      "year": 2023,
+      "value": 265148,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C105",
+      "enabled": true
+    },
+    {
+      "id": "e97873cf41e1",
+      "area": "usak4",
+      "year": 2023,
+      "value": 19939,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C106",
+      "enabled": true
+    },
+    {
+      "id": "fb8f9d99e0f5",
+      "area": "usak5",
+      "year": 2023,
+      "value": 12025,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C107",
+      "enabled": true
+    },
+    {
+      "id": "561c29f1c22f",
+      "area": "usak0",
+      "year": 2024,
+      "value": 34897,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C108",
+      "enabled": true
+    },
+    {
+      "id": "7bbc29d5d6a1",
+      "area": "usak1",
+      "year": 2024,
+      "value": 34596,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C109",
+      "enabled": true
+    },
+    {
+      "id": "87e616851a4e",
+      "area": "usak2",
+      "year": 2024,
+      "value": 9623,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C110",
+      "enabled": true
+    },
+    {
+      "id": "a05c93b470d2",
+      "area": "usak3",
+      "year": 2024,
+      "value": 265063,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C111",
+      "enabled": true
+    },
+    {
+      "id": "f144f9933f4d",
+      "area": "usak4",
+      "year": 2024,
+      "value": 19481,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C112",
+      "enabled": true
+    },
+    {
+      "id": "27c0b07a1d43",
+      "area": "usak5",
+      "year": 2024,
+      "value": 11650,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C113",
+      "enabled": true
+    },
+    {
+      "id": "8428344e8d13",
+      "area": "usak0",
+      "year": 2025,
+      "value": 34624,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C114",
+      "enabled": true
+    },
+    {
+      "id": "df437f117c0d",
+      "area": "usak1",
+      "year": 2025,
+      "value": 34444,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C115",
+      "enabled": true
+    },
+    {
+      "id": "a2e86b3e601a",
+      "area": "usak2",
+      "year": 2025,
+      "value": 9408,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C116",
+      "enabled": true
+    },
+    {
+      "id": "a9f233f5299c",
+      "area": "usak3",
+      "year": 2025,
+      "value": 265371,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C117",
+      "enabled": true
+    },
+    {
+      "id": "1012be99bef0",
+      "area": "usak4",
+      "year": 2025,
+      "value": 19193,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C118",
+      "enabled": true
+    },
+    {
+      "id": "a0fe1a6e1597",
+      "area": "usak5",
+      "year": 2025,
+      "value": 11365,
+      "kind": "population",
+      "source": "TÜİK MEDAS — pivot_ilçe.xls / Sheet0!C119",
+      "enabled": true
+    }
+  ],
+  "waste": [
+    {
+      "id": "e0f2caf8df63",
+      "area": "*",
+      "year": 2001,
+      "value": 1.34,
+      "kind": "q",
+      "source": "TÜİK MEDAS — pivot_atık.xls / Sheet0!5, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "7e904771d5ec",
+      "area": "*",
+      "year": 2002,
+      "value": 1.38,
+      "kind": "q",
+      "source": "TÜİK MEDAS — pivot_atık.xls / Sheet0!6, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "0d5ddbeab479",
+      "area": "*",
+      "year": 2003,
+      "value": 1.46,
+      "kind": "q",
+      "source": "TÜİK MEDAS — pivot_atık.xls / Sheet0!7, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "851ac36d17d3",
+      "area": "*",
+      "year": 2004,
+      "value": 1.52,
+      "kind": "q",
+      "source": "TÜİK MEDAS — pivot_atık.xls / Sheet0!8, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "93e4ff889aa8",
+      "area": "*",
+      "year": 2006,
+      "value": 1.21,
+      "kind": "q",
+      "source": "TÜİK MEDAS — pivot_atık.xls / Sheet0!9, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "721872f09008",
+      "area": "*",
+      "year": 2008,
+      "value": 1.22,
+      "kind": "q",
+      "source": "TÜİK MEDAS — pivot_atık.xls / Sheet0!10, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "038f4e03b948",
+      "area": "*",
+      "year": 2010,
+      "value": 1.24,
+      "kind": "q",
+      "source": "TÜİK MEDAS — pivot_atık.xls / Sheet0!11, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "788e35a648ec",
+      "area": "*",
+      "year": 2012,
+      "value": 1.31,
+      "kind": "q",
+      "source": "TÜİK MEDAS — pivot_atık.xls / Sheet0!12, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "9f7f32387f77",
+      "area": "*",
+      "year": 2014,
+      "value": 1.18,
+      "kind": "q",
+      "source": "TÜİK MEDAS — pivot_atık.xls / Sheet0!13, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "04fa7ddf01af",
+      "area": "*",
+      "year": 2016,
+      "value": 1.48,
+      "kind": "q",
+      "source": "TÜİK MEDAS — pivot_atık.xls / Sheet0!14, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "5263fb2986fb",
+      "area": "*",
+      "year": 2018,
+      "value": 1.41,
+      "kind": "q",
+      "source": "TÜİK MEDAS — pivot_atık.xls / Sheet0!15, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "71d2f867125f",
+      "area": "*",
+      "year": 2020,
+      "value": 1.31,
+      "kind": "q",
+      "source": "TÜİK MEDAS — pivot_atık.xls / Sheet0!16, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "26cc644aeeaf",
+      "area": "*",
+      "year": 2022,
+      "value": 1.14,
+      "kind": "q",
+      "source": "TÜİK MEDAS — pivot_atık.xls / Sheet0!17, sütun 4",
+      "enabled": true
+    },
+    {
+      "id": "74d27cd97972",
+      "area": "*",
+      "year": 2024,
+      "value": 1.1,
+      "kind": "q",
+      "source": "TÜİK MEDAS — pivot_atık.xls / Sheet0!18, sütun 4",
+      "enabled": true
+    }
+  ],
+  "profiles": [],
+  "capture": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capture_source": "",
+  "facilities": [],
+  "routes": [],
+  "legal_reviews": [],
+  "finances": [],
+  "note": "Gerçek TÜİK nüfus ve kişi başı belediye atığı kayıtları. Fizibilite için artış oranı, karakterizasyon ve tesis verileri kullanıcı tarafından girilir.",
+  "rounding": "Tam hassasiyet",
+  "revision": 0
+}

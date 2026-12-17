@@ -1,0 +1,2 @@
+# Yazılım bağımlılıkları
+Programın temel Python/Tk arayüzü Windows Python dağıtımına dayanır. Excel için paket içi openpyxl 3.1.5 (MIT), xlrd 2.0.1 (BSD), et_xmlfile 2.0.0 (MIT) dağıtım bilgileri vendor dizinindedir. Ek rapor ve derleme bağımlılıkları requirements-extra.txt dosyasındaki açık kaynak kütüphanelerdir. Bunlar yazılım bileşenleridir; mühendislik mevzuat kaynak kısıtı ile karıştırılmamalıdır. Her bağımlılık kendi lisansına tabidir.

@@ -1,0 +1,36 @@
+test_ad (test_engine.EngineTests.test_ad) ... ok
+test_aty_strict (test_engine.EngineTests.test_aty_strict) ... ok
+test_bad_character (test_engine.EngineTests.test_bad_character) ... ok
+test_compliance (test_engine.EngineTests.test_compliance) ... ok
+test_compost_disabled_no_loss (test_engine.EngineTests.test_compost_disabled_no_loss) ... ok
+test_fallback_and_period (test_engine.EngineTests.test_fallback_and_period) ... ok
+test_fod (test_engine.EngineTests.test_fod) ... ok
+test_gas_after_closure (test_engine.EngineTests.test_gas_after_closure) ... ok
+test_gov_only (test_engine.EngineTests.test_gov_only) ... ok
+test_invalid_pays_and_cycles (test_engine.EngineTests.test_invalid_pays_and_cycles) ... ok
+test_ko_bk (test_engine.EngineTests.test_ko_bk) ... ok
+test_lock_backup (test_engine.EngineTests.test_lock_backup) ... ok
+test_medas (test_engine.EngineTests.test_medas) ... ok
+test_mus (test_engine.EngineTests.test_mus) ... ok
+test_outputs (test_engine.EngineTests.test_outputs) ... ok
+test_partial (test_engine.EngineTests.test_partial) ... ok
+test_period_weights (test_engine.EngineTests.test_period_weights) ... ok
+test_rich_report (test_engine.EngineTests.test_rich_report) ... ok
+test_seasonal_projection (test_engine.EngineTests.test_seasonal_projection) ... ok
+test_volume_limit (test_engine.EngineTests.test_volume_limit) ... ok
+test_annual_capacity_and_open_flow (test_workbook.WorkbookTests.test_annual_capacity_and_open_flow) ... ok
+test_annual_parameter_changes_actual_calculation (test_workbook.WorkbookTests.test_annual_parameter_changes_actual_calculation) ... ok
+test_edit_q_and_multi_paste (test_workbook.WorkbookTests.test_edit_q_and_multi_paste) ... ok
+test_expanded_includes_all_engine_keys (test_workbook.WorkbookTests.test_expanded_includes_all_engine_keys) ... ok
+test_export_merged_cells_direct_inputs (test_workbook.WorkbookTests.test_export_merged_cells_direct_inputs) ... ok
+test_facilities_direct_selection (test_workbook.WorkbookTests.test_facilities_direct_selection) ... ok
+test_no_result_inputs_and_template (test_workbook.WorkbookTests.test_no_result_inputs_and_template) ... ok
+test_original_258_reference (test_workbook.WorkbookTests.test_original_258_reference) ... ok
+test_original_order (test_workbook.WorkbookTests.test_original_order) ... ok
+test_pop_format_and_validation (test_workbook.WorkbookTests.test_pop_format_and_validation) ... ok
+test_target_over_availability_reject (test_workbook.WorkbookTests.test_target_over_availability_reject) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 3.497s
+
+OK

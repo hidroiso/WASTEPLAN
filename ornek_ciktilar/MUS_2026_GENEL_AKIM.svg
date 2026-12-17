@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1514" height="437" viewBox="0 0 1514 437">
+<defs><marker id="a" markerWidth="10" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L10 3.5 L0 7 Z" fill="#527766"/></marker></defs>
+<rect width="1514" height="437" fill="#f6faf6"/>
+<text x="28" y="34" font-size="18" font-family="Arial" font-weight="bold" fill="#234f3e">NETEN WASTEPLAN PRO — 2026 — t/yıl</text>
+<text x="28" y="58" font-size="12" font-family="Arial" fill="#607467">Aynı alıcıya giden akımlar toplanmıştır; çıkış ayrıntıları akım tablosunda.</text>
+<polyline points="289,129.0 334,129.0 334,129.0 434,129.0" fill="none" stroke="#527766" stroke-width="2" marker-end="url(#a)"><title>Atık: 13,537.950 t</title></polyline>
+<polyline points="289,265.0 334,265.0 334,265.0 434,265.0" fill="none" stroke="#527766" stroke-width="2" marker-end="url(#a)"><title>Atık: 76,715.050 t</title></polyline>
+<polyline points="679,265.0 746,265.0 746,129.0 824,129.0" fill="none" stroke="#527766" stroke-width="2" marker-end="url(#a)"><title>Bakiye: 19,097.950 t</title></polyline>
+<polyline points="679,250.33333333333334 715,250.33333333333334 715,364 1169,364 1169,140.0 1214,140.0" fill="none" stroke="#527766" stroke-width="2" marker-end="url(#a)"><title>Bakiye: 37,589.959 t</title></polyline>
+<polyline points="679,279.6666666666667 768,279.6666666666667 768,265.0 824,265.0" fill="none" stroke="#527766" stroke-width="2" marker-end="url(#a)"><title>Bakiye: 20,027.141 t</title></polyline>
+<polyline points="1069,118.0 1114,118.0 1114,118.0 1214,118.0" fill="none" stroke="#527766" stroke-width="2" marker-end="url(#a)"><title>Ön işlem reddi: 3,819.590 t; Ürün: 4,277.941 t; Bakiye: 6,875.262 t</title></polyline>
+<polyline points="1069,140.0 1136,140.0 1136,265.0 1214,265.0" fill="none" stroke="#527766" stroke-width="2" marker-end="url(#a)"><title>Net proses çıkışı/kayıp: 4,125.157 t</title></polyline>
+<rect x="824" y="95" width="245" height="68" rx="8" fill="#e1efdb" stroke="#608b54" stroke-width="1.5"/>
+<text x="946.5" y="118" font-family="Arial" text-anchor="middle" font-size="13" fill="#234f3e">Kompost — yaş kütle testi</text>
+<rect x="824" y="231" width="245" height="68" rx="8" fill="#fff2d5" stroke="#608b54" stroke-width="1.5"/>
+<text x="946.5" y="254" font-family="Arial" text-anchor="middle" font-size="13" fill="#234f3e">Bekleyen / rota eksik</text>
+<rect x="44" y="95" width="245" height="68" rx="8" fill="#e1efdb" stroke="#608b54" stroke-width="1.5"/>
+<text x="166.5" y="118" font-family="Arial" text-anchor="middle" font-size="13" fill="#234f3e">Kaynakta ayrı toplama</text>
+<rect x="44" y="231" width="245" height="68" rx="8" fill="#e1efdb" stroke="#608b54" stroke-width="1.5"/>
+<text x="166.5" y="254" font-family="Arial" text-anchor="middle" font-size="13" fill="#234f3e">Karışık belediye atığı</text>
+<rect x="434" y="95" width="245" height="68" rx="8" fill="#e1efdb" stroke="#608b54" stroke-width="1.5"/>
+<text x="556.5" y="118" font-family="Arial" text-anchor="middle" font-size="13" fill="#234f3e">Ayrı toplama — alıcı kanıtı</text>
+<text x="556.5" y="135" font-family="Arial" text-anchor="middle" font-size="13" fill="#234f3e">eksik</text>
+<rect x="434" y="231" width="245" height="68" rx="8" fill="#e1efdb" stroke="#608b54" stroke-width="1.5"/>
+<text x="556.5" y="254" font-family="Arial" text-anchor="middle" font-size="13" fill="#234f3e">Mekanik ayırma — test</text>
+<rect x="1214" y="95" width="245" height="68" rx="8" fill="#e1efdb" stroke="#608b54" stroke-width="1.5"/>
+<text x="1336.5" y="118" font-family="Arial" text-anchor="middle" font-size="13" fill="#234f3e">Depolama — koşullu test</text>
+<rect x="1214" y="231" width="245" height="68" rx="8" fill="#e5e9ed" stroke="#608b54" stroke-width="1.5"/>
+<text x="1336.5" y="254" font-family="Arial" text-anchor="middle" font-size="13" fill="#234f3e">Tanımlı net proses</text>
+<text x="1336.5" y="271" font-family="Arial" text-anchor="middle" font-size="13" fill="#234f3e">çıkışı/kayıp</text>
+<text x="384.0" y="117.0" text-anchor="middle" font-size="11" fill="#25382f" font-family="Arial" stroke="#f6faf6" stroke-width="4" paint-order="stroke">13.537,95 t</text>
+<text x="384.0" y="253.0" text-anchor="middle" font-size="11" fill="#25382f" font-family="Arial" stroke="#f6faf6" stroke-width="4" paint-order="stroke">76.715,05 t</text>
+<text x="785.0" y="117.0" text-anchor="middle" font-size="11" fill="#25382f" font-family="Arial" stroke="#f6faf6" stroke-width="4" paint-order="stroke">19.097,95 t</text>
+<text x="946.5" y="350" text-anchor="middle" font-size="11" fill="#25382f" font-family="Arial" stroke="#f6faf6" stroke-width="4" paint-order="stroke">37.589,96 t</text>
+<text x="796.0" y="253.0" text-anchor="middle" font-size="11" fill="#25382f" font-family="Arial" stroke="#f6faf6" stroke-width="4" paint-order="stroke">20.027,14 t</text>
+<text x="1164.0" y="106.0" text-anchor="middle" font-size="11" fill="#25382f" font-family="Arial" stroke="#f6faf6" stroke-width="4" paint-order="stroke">14.972,79 t (3 çıkış)</text>
+<text x="1175.0" y="253.0" text-anchor="middle" font-size="11" fill="#25382f" font-family="Arial" stroke="#f6faf6" stroke-width="4" paint-order="stroke">4.125,16 t</text>
+</svg>
